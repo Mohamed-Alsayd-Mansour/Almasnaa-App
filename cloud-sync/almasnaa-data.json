@@ -1,7 +1,7 @@
 {
   "app": "almasnaa",
   "version": 1,
-  "exported_at": "2026-11-23T19:25:10.637779",
+  "exported_at": "2026-11-24T22:05:22.286061",
   "data": {
     "rooms": [
       {
@@ -817,6 +817,50 @@
         "marble_piece_count": 1,
         "created_at": "2026-11-23T16:37:54.508616",
         "updated_at": "2026-11-23T16:37:54.508616"
+      },
+      {
+        "id": "72371106-5317-4ede-a5ea-6c3266bb194f",
+        "name": "سفرة برشلونة رمادي",
+        "piece_count": 14,
+        "glass_piece_count": 5,
+        "partition_piece_count": 0,
+        "partition_count": 2,
+        "marble_piece_count": 1,
+        "created_at": "2026-11-24T13:56:40.597094",
+        "updated_at": "2026-11-24T13:56:40.597094"
+      },
+      {
+        "id": "117980bf-91d6-4caf-9b6a-9ef7336148f3",
+        "name": "سفرة برشلونة بني",
+        "piece_count": 14,
+        "glass_piece_count": 5,
+        "partition_piece_count": 0,
+        "partition_count": 2,
+        "marble_piece_count": 1,
+        "created_at": "2026-11-24T13:57:40.460909",
+        "updated_at": "2026-11-24T13:57:40.460909"
+      },
+      {
+        "id": "b3407fdf-210f-4b3b-bbf1-12ed8b5ec447",
+        "name": "نوم ديانا",
+        "piece_count": 28,
+        "glass_piece_count": 3,
+        "partition_piece_count": 1,
+        "partition_count": 11,
+        "marble_piece_count": 0,
+        "created_at": "2026-11-24T15:39:05.587954",
+        "updated_at": "2026-11-24T15:39:05.587954"
+      },
+      {
+        "id": "2d40a48b-adba-45a6-a199-a1b299248703",
+        "name": "نوم لافندر",
+        "piece_count": 34,
+        "glass_piece_count": 0,
+        "partition_piece_count": 1,
+        "partition_count": 8,
+        "marble_piece_count": 3,
+        "created_at": "2026-11-24T16:36:33.143305",
+        "updated_at": "2026-11-24T16:36:33.143305"
       }
     ],
     "sessions": [
