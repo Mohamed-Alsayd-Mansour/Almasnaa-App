@@ -1,7 +1,7 @@
 {
   "app": "almasnaa",
   "version": 1,
-  "exported_at": "2026-11-24T22:05:22.286061",
+  "exported_at": "2026-11-30T14:04:09.698442",
   "data": {
     "rooms": [
       {
@@ -861,6 +861,28 @@
         "marble_piece_count": 3,
         "created_at": "2026-11-24T16:36:33.143305",
         "updated_at": "2026-11-24T16:36:33.143305"
+      },
+      {
+        "id": "d0f28e63-97a8-416a-90c3-4f60444dc60c",
+        "name": "أطفال تولين ٢م",
+        "piece_count": 19,
+        "glass_piece_count": 4,
+        "partition_piece_count": 2,
+        "partition_count": 6,
+        "marble_piece_count": 0,
+        "created_at": "2026-11-25T11:40:50.692965",
+        "updated_at": "2026-11-25T11:40:50.692965"
+      },
+      {
+        "id": "26891de7-1a20-44a5-8718-3aebbb128170",
+        "name": "أطفال يارا ٢م",
+        "piece_count": 19,
+        "glass_piece_count": 4,
+        "partition_piece_count": 1,
+        "partition_count": 6,
+        "marble_piece_count": 0,
+        "created_at": "2026-11-25T14:13:32.831377",
+        "updated_at": "2026-11-25T14:13:32.831377"
       }
     ],
     "sessions": [
@@ -7878,17 +7900,17 @@
         "has_specifications": false,
         "specifications_text": "",
         "special_piece_count": 0,
-        "problem": "الدولاب هيتنصب",
+        "problem": "",
         "is_partial": false,
         "part_name": "",
         "partial_piece_count": 0,
         "original_deficiencies": "دولاب كامل رقم ١٣ - زجاجة دوسيه التسريحة - ٢ اسطامة ٣٦",
-        "current_deficiencies": "دولاب كامل رقم ١٣",
+        "current_deficiencies": "",
         "original_missing_count": 3,
-        "current_missing_count": 1,
+        "current_missing_count": 0,
         "created_at": "2026-10-31T08:49:58.388142",
-        "updated_at": "2026-11-01T13:40:27.169961",
-        "last_deficiency_update_at": "2026-11-01T13:40:20.433010"
+        "updated_at": "2026-11-30T14:02:39.882357",
+        "last_deficiency_update_at": "2026-11-30T14:00:54.621472"
       },
       {
         "id": "6570168f-d1ed-4f10-bfdc-19e37bcca44a",
@@ -9222,17 +9244,17 @@
         "has_specifications": false,
         "specifications_text": "",
         "special_piece_count": 0,
-        "problem": "جايين من النجارة مقاس غلط",
+        "problem": "",
         "is_partial": false,
         "part_name": "",
         "partial_piece_count": 0,
         "original_deficiencies": "٢ سرير كاملين",
-        "current_deficiencies": "٢ سرير كاملين",
+        "current_deficiencies": "",
         "original_missing_count": 1,
-        "current_missing_count": 1,
+        "current_missing_count": 0,
         "created_at": "2026-11-05T08:34:03.563036",
-        "updated_at": "2026-11-05T19:58:04.774610",
-        "last_deficiency_update_at": "2026-11-05T08:39:17.532900"
+        "updated_at": "2026-11-30T14:03:24.532834",
+        "last_deficiency_update_at": "2026-11-30T14:03:14.488075"
       },
       {
         "id": "e0e84a6b-13f6-41d6-93a6-a2f0b951842b",
@@ -9510,17 +9532,17 @@
         "has_specifications": false,
         "specifications_text": "",
         "special_piece_count": 0,
-        "problem": "القاطوع في الكابينة - الجمب عطلان رم",
+        "problem": "",
         "is_partial": false,
         "part_name": "",
         "partial_piece_count": 0,
         "original_deficiencies": "قاطوع ٤٠ × ٤٠ سم - جمب ٦",
-        "current_deficiencies": "قاطوع ٤٠ × ٤٠ سم - جمب ٦",
+        "current_deficiencies": "",
         "original_missing_count": 2,
-        "current_missing_count": 2,
+        "current_missing_count": 0,
         "created_at": "2026-11-05T17:12:34.105899",
-        "updated_at": "2026-11-05T17:12:34.105899",
-        "last_deficiency_update_at": null
+        "updated_at": "2026-11-30T14:02:44.629404",
+        "last_deficiency_update_at": "2026-11-30T14:01:11.688218"
       },
       {
         "id": "b66d41a7-7471-4465-b6de-4b6a58cad5df",
@@ -9542,17 +9564,17 @@
         "has_specifications": false,
         "specifications_text": "",
         "special_piece_count": 0,
-        "problem": "رم",
+        "problem": "",
         "is_partial": false,
         "part_name": "",
         "partial_piece_count": 0,
         "original_deficiencies": "برواز",
-        "current_deficiencies": "برواز",
+        "current_deficiencies": "",
         "original_missing_count": 1,
-        "current_missing_count": 1,
+        "current_missing_count": 0,
         "created_at": "2026-11-05T17:13:06.256161",
-        "updated_at": "2026-11-05T19:58:45.336054",
-        "last_deficiency_update_at": "2026-11-05T18:38:17.974342"
+        "updated_at": "2026-11-30T14:02:49.695307",
+        "last_deficiency_update_at": "2026-11-30T14:01:15.736070"
       },
       {
         "id": "28c6a977-ac44-4b5c-adea-a4768180fd3f",
@@ -9702,17 +9724,17 @@
         "has_specifications": false,
         "specifications_text": "",
         "special_piece_count": 0,
-        "problem": "زجاج وقشرة",
+        "problem": "",
         "is_partial": false,
         "part_name": "",
         "partial_piece_count": 0,
         "original_deficiencies": "٢ ضلفة زجاج ٥ - ضلفة خشب ٥",
-        "current_deficiencies": "٢ ضلفة زجاج ٥ - ضلفة خشب ٥",
+        "current_deficiencies": "",
         "original_missing_count": 2,
-        "current_missing_count": 2,
+        "current_missing_count": 0,
         "created_at": "2026-11-07T16:38:03.613159",
-        "updated_at": "2026-11-07T16:38:03.613159",
-        "last_deficiency_update_at": null
+        "updated_at": "2026-11-30T14:02:55.613887",
+        "last_deficiency_update_at": "2026-11-30T14:01:31.979853"
       },
       {
         "id": "5b99c898-a400-4549-8fec-291f1e64cfeb",
@@ -9734,17 +9756,17 @@
         "has_specifications": false,
         "specifications_text": "",
         "special_piece_count": 0,
-        "problem": "رم",
+        "problem": "",
         "is_partial": false,
         "part_name": "",
         "partial_piece_count": 0,
         "original_deficiencies": "جمب ١١ - ضلفة زجاج ١١",
-        "current_deficiencies": "جمب ١١ - ضلفة زجاج ١١",
+        "current_deficiencies": "",
         "original_missing_count": 2,
-        "current_missing_count": 2,
+        "current_missing_count": 0,
         "created_at": "2026-11-07T17:57:57.297550",
-        "updated_at": "2026-11-07T22:44:20.401770",
-        "last_deficiency_update_at": null
+        "updated_at": "2026-11-30T14:03:01.030087",
+        "last_deficiency_update_at": "2026-11-30T14:01:44.297486"
       },
       {
         "id": "0a8bbbaf-61bf-425b-92d9-581bd9b70026",
@@ -9926,17 +9948,17 @@
         "has_specifications": false,
         "specifications_text": "",
         "special_piece_count": 0,
-        "problem": "نجارة مختلفة",
+        "problem": "",
         "is_partial": false,
         "part_name": "",
         "partial_piece_count": 0,
         "original_deficiencies": "سرير كامل",
-        "current_deficiencies": "سرير كامل",
+        "current_deficiencies": "",
         "original_missing_count": 1,
-        "current_missing_count": 1,
+        "current_missing_count": 0,
         "created_at": "2026-11-14T21:20:33.814463",
-        "updated_at": "2026-11-14T21:20:33.814463",
-        "last_deficiency_update_at": null
+        "updated_at": "2026-11-30T14:03:06.948991",
+        "last_deficiency_update_at": "2026-11-30T14:01:49.362276"
       },
       {
         "id": "c4f1081f-84c8-43d7-bc8b-aac355735d07",
@@ -9990,17 +10012,17 @@
         "has_specifications": false,
         "specifications_text": "",
         "special_piece_count": 0,
-        "problem": "تنجيد",
+        "problem": "",
         "is_partial": false,
         "part_name": "",
         "partial_piece_count": 0,
         "original_deficiencies": "٢ سرير كبير ٣٠،٢٩ - جناح ٧",
-        "current_deficiencies": "٢ سرير كبير ٣٠،٢٩ - جناح ٧",
+        "current_deficiencies": "",
         "original_missing_count": 2,
-        "current_missing_count": 2,
+        "current_missing_count": 0,
         "created_at": "2026-11-14T21:25:21.054381",
-        "updated_at": "2026-11-14T21:25:21.054381",
-        "last_deficiency_update_at": null
+        "updated_at": "2026-11-30T14:03:30.122613",
+        "last_deficiency_update_at": "2026-11-30T14:01:54.428123"
       },
       {
         "id": "cac3a767-217d-4e58-90b2-8535f42700d2",
@@ -10022,17 +10044,17 @@
         "has_specifications": false,
         "specifications_text": "",
         "special_piece_count": 0,
-        "problem": "تنجيد",
+        "problem": "",
         "is_partial": false,
         "part_name": "",
         "partial_piece_count": 0,
         "original_deficiencies": "٢ سرير كبير ٢٨،٢٧ - جناح ٥",
-        "current_deficiencies": "٢ سرير كبير ٢٨،٢٧ - جناح ٥",
+        "current_deficiencies": "",
         "original_missing_count": 2,
-        "current_missing_count": 2,
+        "current_missing_count": 0,
         "created_at": "2026-11-14T21:26:46.909523",
-        "updated_at": "2026-11-14T21:26:46.909523",
-        "last_deficiency_update_at": null
+        "updated_at": "2026-11-30T14:03:36.545018",
+        "last_deficiency_update_at": "2026-11-30T14:01:57.923438"
       },
       {
         "id": "f36dcc83-6585-497f-a88f-bbb16f33eb6d",
@@ -10054,17 +10076,17 @@
         "has_specifications": false,
         "specifications_text": "",
         "special_piece_count": 0,
-        "problem": "ناقص عند عم محسن",
+        "problem": "",
         "is_partial": false,
         "part_name": "",
         "partial_piece_count": 0,
         "original_deficiencies": "٢ كعب استلس للكمود والتسريحة",
-        "current_deficiencies": "٢ كعب استلس للكمود والتسريحة",
+        "current_deficiencies": "",
         "original_missing_count": 1,
-        "current_missing_count": 1,
+        "current_missing_count": 0,
         "created_at": "2026-11-14T21:28:31.509744",
-        "updated_at": "2026-11-14T21:28:31.509744",
-        "last_deficiency_update_at": null
+        "updated_at": "2026-11-30T14:03:40.678140",
+        "last_deficiency_update_at": "2026-11-30T14:02:09.376697"
       }
     ],
     "people": [
