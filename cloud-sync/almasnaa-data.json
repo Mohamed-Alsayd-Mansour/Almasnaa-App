@@ -1,7 +1,7 @@
 {
   "app": "almasnaa",
   "version": 1,
-  "exported_at": "2026-11-30T14:04:09.698442",
+  "exported_at": "2026-12-30T16:20:19.708553",
   "data": {
     "rooms": [
       {
@@ -883,6 +883,61 @@
         "marble_piece_count": 0,
         "created_at": "2026-11-25T14:13:32.831377",
         "updated_at": "2026-11-25T14:13:32.831377"
+      },
+      {
+        "id": "0a3d4770-6577-40f0-91d7-4a0916589940",
+        "name": "نوم أريكس",
+        "piece_count": 28,
+        "glass_piece_count": 4,
+        "partition_piece_count": 1,
+        "partition_count": 7,
+        "marble_piece_count": 0,
+        "created_at": "2026-12-27T12:48:22.105334",
+        "updated_at": "2026-12-27T12:48:22.105334"
+      },
+      {
+        "id": "eac0a27a-b727-4dbd-bdfc-a4b4bce1ad0d",
+        "name": "سفرة فرنساوي",
+        "piece_count": 30,
+        "glass_piece_count": 6,
+        "partition_piece_count": 1,
+        "partition_count": 2,
+        "marble_piece_count": 0,
+        "created_at": "2026-12-30T10:32:57.122115",
+        "updated_at": "2026-12-30T13:03:39.889086"
+      },
+      {
+        "id": "04d09fdf-8e58-4d2d-bef2-723236035109",
+        "name": "نوم أريج",
+        "piece_count": 31,
+        "glass_piece_count": 0,
+        "partition_piece_count": 1,
+        "partition_count": 6,
+        "marble_piece_count": 4,
+        "created_at": "2026-12-30T10:37:02.967023",
+        "updated_at": "2026-12-30T10:55:30.869851"
+      },
+      {
+        "id": "79a9bffe-7b40-4338-a858-c76d45c29588",
+        "name": "نوم ريتش",
+        "piece_count": 23,
+        "glass_piece_count": 0,
+        "partition_piece_count": 2,
+        "partition_count": 11,
+        "marble_piece_count": 3,
+        "created_at": "2026-12-30T14:07:52.045477",
+        "updated_at": "2026-12-30T14:07:52.045477"
+      },
+      {
+        "id": "cfd4b68d-937a-4a78-9565-4b8a6e61098c",
+        "name": "سفرة بانوراما",
+        "piece_count": 25,
+        "glass_piece_count": 8,
+        "partition_piece_count": 1,
+        "partition_count": 2,
+        "marble_piece_count": 2,
+        "created_at": "2026-12-30T16:19:45.061364",
+        "updated_at": "2026-12-30T16:19:45.061364"
       }
     ],
     "sessions": [
